@@ -1,5 +1,32 @@
-Welcome to the micropython wiki!
+Welcome to the MicroPython for RA MCU wiki!
 
-# Versioning scheme
-* same as amazon-freertos renesas repo:
-  * https://github.com/renesas/amazon-freertos/wiki#amazon-freertos-for-renesas-mcus-versioning
+* Following contents include Japanese only.
+  * 日本語ページはこちら: [ホーム](https://github.com/TakeoTakahashi2020/test-mpy-doc/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
+
+## Outline
+* MicroPython runs on Renesas RA Family microcontroller boards.
+* MicroPython supports Python Programming Language and MicroPython library which is a small subset of the Python standard library.
+* You can use the peripherals of RA Family and connected devices by Python Programing Language.
+
+## Contents
+* [[How to use MicroPython for RA MCU]]
+  * What to prepare
+  * How to program firmware on a target board
+* [[RA4M1 Clicker Board]]
+* [[EK-RA6M2 Board]]
+* [[Edit/Execute program]]
+* [[MicroPython Library]]
+* Sample Programs
+  * [[Sample File Access]]
+  * [[Sample SD Card]]
+  * [[Sample Pin Interrupt – Switch detection]]
+  * [[Sample Timer – Function called by Timer]]
+  * [[Sample I2C – Device Scan]]
+  * [[Sample I2C – Reading and writing I2C ROM]]
+  * [[Sample SPI MAX7219 8x8 LED Matrix]]
+  * [[Sample – NeoPixel]]
+  * [[Sample Assembler]]
+  * [[Sample Asyncio]]
+  * [[Sample – REPL Prompt]]
+* [[Limitations]]
+

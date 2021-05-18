@@ -1,0 +1,17 @@
+![image](uploads/a3e8879e8f72ec7eda9dfae6e478649b/image.png)
+
+![image](uploads/2998f07b6ac8d1e96f396b2a57cba4e3/image.png)
+![image](uploads/2d5970b85d2841c260c71bce7d7856bf/image.png)
+* NeoPixel's Data In pin is connected to the MCU's P101 (SPI-MOSI) pin, and 5V and GND are interconnected, for a total of 3 pins.
+
+
+
+### Notes about NeoPixel driver
+
+* The original is https://github.com/JanBednarik/micropython-ws2812 
+* One SPI clock is assigned to NeoPixel's low pulse, two clocks are assigned to high pulse, one bit is expressed by four clocks, and it is transmitted by DMA so that the waveform is not disturbed by software processing and interrupts.
+* In this implementation, DMA is not used, the encoding method is followed, 1 bit is expressed by 4 clocks, and 1 byte data is transferred by 32-bit transfer of SPI.
+
+![image](uploads/bf910b7202d4049b2a9c087617c4e883/image.png)
+
+* Waveform when transmitting 1-byte data of 01010101
