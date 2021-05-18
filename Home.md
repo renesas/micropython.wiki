@@ -1,7 +1,7 @@
 Welcome to the MicroPython for RA MCU wiki!
 
 * Following contents include Japanese only.
-  * 日本語ページはこちら: [ホーム](https://github.com/TakeoTakahashi2020/test-mpy-doc/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
+  * 日本語ページはこちら: [ホーム](https://github.com/renesas/micropython/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
 
 ## Outline
 * MicroPython runs on Renesas RA Family microcontroller boards.
