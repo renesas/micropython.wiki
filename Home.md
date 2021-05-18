@@ -14,7 +14,7 @@ Welcome to the MicroPython for RA MCU wiki!
   * How to program firmware on a target board
 * [[RA4M1 Clicker Board]]
 * [[EK-RA6M2 Board]]
-* [[Edit/Execute program]]
+* [[Edit and Execute program]]
 * [[MicroPython Library]]
 * Sample Programs
   * [[Sample File Access]]
