@@ -29,4 +29,5 @@ Welcome to the MicroPython for RA MCU wiki!
   * [[Sample Asyncio]]
   * [[Sample – REPL Prompt]]
 * [[Limitations]]
+* [[How to build]]
 

@@ -20,6 +20,7 @@
   * [[Sample Asyncio]]
   * [[Sample – REPL Prompt]]
 * [[Limitations]]
+* [[How to build]]
 
 # ホーム
 * [[ホーム]]
@@ -43,3 +44,4 @@
   * [[サンプル - Asyncio]]
   * [[サンプル – REPLプロンプト]]
 * [[制限事項など]]
+* [[ビルド方法]]
