@@ -27,6 +27,7 @@
         ```
         or
         ```
+        cd ports/ra
         ./build_ra4m1_clicker.sh
         ./build_ra4m1_ek.sh
         ./build_ra4w1_ek.sh
