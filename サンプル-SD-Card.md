@@ -2,7 +2,7 @@
 
 * SD Cardをマウントします
 
-```
+```Python
 import pyb
 import os
 

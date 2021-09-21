@@ -2,7 +2,7 @@
 
 * Mount SD Card
 
-```
+```Python
 import pyb
 import os
 
