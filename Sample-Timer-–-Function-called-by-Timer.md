@@ -1,7 +1,7 @@
 ![image](uploads/980df737f69abd2bad734b8d03cf50a9/image.png)
 * The software timer function calls print (2) every 2 seconds.
 
-```
+```Python
 from machine import Timer
 
 tim = Timer(-1)

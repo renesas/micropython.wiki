@@ -2,7 +2,7 @@
 
 * ソフトウェアタイマ機能で、２秒ごとに、print(2)を呼び出します。
 
-```
+```Python
 from machine import Timer
 
 tim = Timer(-1)
