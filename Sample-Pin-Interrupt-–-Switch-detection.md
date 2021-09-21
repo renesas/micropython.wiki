@@ -2,7 +2,8 @@
 * Pressing Button Switch,  print (“intr”) is executed.
 * Specify P304 for RA4M1 Clicker, P105 for EK-RA6M2.	
 * Example for RA4M1 Clicker:
-```
+
+```Python
 from pyb import Pin,ExtInt
 
 callback = lambda e: print("intr")
