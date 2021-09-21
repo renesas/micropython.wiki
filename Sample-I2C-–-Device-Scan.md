@@ -1,12 +1,28 @@
 ![image](uploads/4c6ac7e91ea225734f3eb7a2db5949ff/image.png)
 
-* Lists the devices connected to the I2C bus.
-* I am connecting the Mikroe sensor board
+* Scan I2C bus and list connected devices.
+* Example for RA4M1 Clicker:
 
-![image](uploads/fa75ee34cc457c912ac9358258d285fd/image.png)
-![image](uploads/bb77c750520dbe1d7d013d6d9f7bb83c/image.png)
+```
+import machine
 
-  * EK-RA6M2: P100 for scl, P206 for sda
-  * RA4M1 Clicker: P205 for scl, P206 for sda
-  * VCC and GND -> Total 4 pins
-  * Since it is software I2C, another pin can be used.
+i2c = machine.I2C(scl=machine.Pin.cpu.P205, sda=machine.Pin.cpu.P206)
+
+print('Scan i2c bus...')
+devices = i2c.scan()
+
+if len(devices) == 0:
+  print("No i2c device !")
+else:
+  print('i2c devices found: ', len(devices))
+
+for device in devices:
+  print("Decimal address: ", device, " | Hexa address: ", hex(device))
+```
+
+
+![image](uploads/sample-i2c-device-scan.bmp)
+
+  * Connect scl(P100), sda(P206), VCC and GND for EK-RA6M2.
+  * Connect scl(P205), sda(P206), VCC and GND for RA4M1 Clicker.
+  * Other pin can be used because this feature is supported by software I2C.

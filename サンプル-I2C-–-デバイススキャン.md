@@ -1,13 +1,27 @@
 ![image](uploads/a169e2323744e9b2a5a6dc050e28d155/image.png)
 
-* machineモジュールのI2Cを使用
-* I2Cバスに接続されているデバイスをリストします。
+* I2Cバスをスキャンして、接続されているデバイスのアドレスを表示します。
+* RA4M1 Clickerの例：
 
-![image](uploads/d5acd7e9f72a7793015c8367eb0e7bf5/image.png)
+```
+import machine
 
-![image](uploads/1467034df6a03c7368b67397cbea8391/image.png)
+i2c = machine.I2C(scl=machine.Pin.cpu.P205, sda=machine.Pin.cpu.P206)
 
-* EK-RA6M2:sclにP100, sdaにP206
-* RA4M1 Clicker:sclにP205, sdaにP206
-* VCC, GNDの4ピンを接続
-* ソフトウェアI2Cなので、別のピンでも接続できます
+print('Scan i2c bus...')
+devices = i2c.scan()
+
+if len(devices) == 0:
+  print("No i2c device !")
+else:
+  print('i2c devices found: ', len(devices))
+
+for device in devices:
+  print("Decimal address: ", device, " | Hexa address: ", hex(device))
+```
+
+![image](uploads/sample-i2c-device-scan.bmp)
+
+* EK-RA6M2では、scl(P100), sda(P206), VCC, GND の4ピンを接続します。
+* RA4M1 Clickerでは、scl(P205), sda(P206), VCC, GND の4ピンを接続します。
+* ソフトウェアI2Cなので、別のピンでも接続できます。
