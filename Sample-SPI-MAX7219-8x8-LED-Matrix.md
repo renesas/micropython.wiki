@@ -1,7 +1,30 @@
 ![image](uploads/78acab9996ea61c0045b6661fcd797a2/image.png)
-* Connect the MAX7219 8x8 LED Matrix to SPI-Channel 1 (MCU SPI0) and CS to P103 pin. Need to upload the max7219.py module file to the target board.
+* Connect the MAX7219 8x8 LED Matrix to SPI-Channel 1 (MCU SPI0) and CS to P103 pin. Need to upload the [max7219.py](https://github.com/mcauser/micropython-max7219) module file to the target board.
+* Example of RA4M1 Clicker:
 
-![image](uploads/e9fc4ca3a17592abb7b29a55b4357f9a/image.png)
-
+```Python
+import pyb
+import max7219
+from machine import Pin, SPI
+spi= SPI(1)
+cs= Pin.cpu.P103
+cs.init(cs.OUT, True)
+display = max7219.Matrix8x8(spi, cs, 1)
+# “1”を座標(0,0)でカラー1で描画
+display.text("1",0,0,1)
+display.show()
+# 消去後、”A”を座標(0,0)にカラー1で描画
+pyb.delay(1000)
+display.fill(0)
+display.show()
+display.text("A",0,0,1)
+display.show()
+#消去後、縦線、横線をカラー1で描画
+pyb.delay(1000)
+display.fill(0)
+display.hline(0,4,8,1)
+display.vline(4,0,8,1)
+display.show()
+```
 
 ![image](uploads/78ff9f5c818d16329885f9995d293081/image.png)
