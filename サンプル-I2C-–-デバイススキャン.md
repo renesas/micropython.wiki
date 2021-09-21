@@ -3,7 +3,7 @@
 * I2Cバスをスキャンして、接続されているデバイスのアドレスを表示します。
 * RA4M1 Clickerの例：
 
-```
+```Python
 import machine
 
 i2c = machine.I2C(scl=machine.Pin.cpu.P205, sda=machine.Pin.cpu.P206)

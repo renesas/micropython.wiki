@@ -3,7 +3,7 @@
 * Scan I2C bus and list connected devices.
 * Example for RA4M1 Clicker:
 
-```
+```Python
 import machine
 
 i2c = machine.I2C(scl=machine.Pin.cpu.P205, sda=machine.Pin.cpu.P206)

@@ -4,7 +4,7 @@
 * I2C ROM (24LC64)の2番地から3バイトデータ(b’abc’)を書き込み、読み出します。
 * EK-RA6M2の例：
 
-```
+```Python
 from pyb import I2C
 import time
 

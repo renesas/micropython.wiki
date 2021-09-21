@@ -5,7 +5,7 @@
 * Writes and reads 3-byte data (b'abc') from address 2 of the I2C ROM (24LC64).
 * Example of EK-RA6M2:
 
-```
+```Python
 from pyb import I2C
 import time
 
