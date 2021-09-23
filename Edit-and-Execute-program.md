@@ -1,19 +1,26 @@
 # How to use
 * Launch Tera Term, select the recognized COM port, select the Setup – Serial port menu, select 115200 for Baud rate, and press Enter. You should see the MicroPython REPL prompt >>.
-  * Supports RA4M1 and RA6M2 (RA4W1 and RA6M1 have not been tested)You can run MicroPython programs from this console.
+  * Supports RA4M1 and RA6M2 (RA4W1 and RA6M1 have not been tested).  You can run MicroPython programs from this console.<p>
 
   <img src="uploads/282dff9eb17cfbb0036ccfd651fb3957/P15.PNG">
 
 # First Sample - LED Blinking
-* As a first sample, let's turn on the LED on the target board board.
-* Try entering the program below.
-* Enter the Enter key several times.
-* Press Ctrl-C to exit the program.
+* As a first sample, let's turn on the LED on the target board.
+* Input following program.
+* Inputting Enter key several times, the program will runs.
+* Input Ctrl-C to exit the program.
 
-  <img src="uploads/a95e175d444d18244c5ddf144a67cd96/P16.PNG">
+```Python
+import pyb
+while True:
+  pyb.LED(1).toggle()
+  pyb.delay(50)
+```
+
+  ![image](uploads/a0e89fdd2388b1b3aad564a211ec81de/image.png)
 
 # Note: about REPL
-* When cutting and pasting an indented program, it is convenient to press Ctrl-E and then Paste.
+* When copy and paste an indented program, it is convenient to press Ctrl-E and then Paste.
 * Run the program with Ctrl-D.
 * Stop the program with Ctrl-C.
 * Then press Ctrl-D to reboot the software.
@@ -27,6 +34,11 @@
 * At startup, it becomes the default folder of "/ flash", and after initialization, two files, boot.py and main.py, are placed.
   * You can run the program at startup by updating main.py.
 * To use the SD card, you need to connect the SD card separately. (Details will be explained separately). In that case, the "/ sd" folder will be the default folder.
+
+```Python
+import os
+os.listdir('/')
+```
 
   <img src="uploads/869aa3b9cb695deaf08ccd1232856bd6/image.png">
 
@@ -65,15 +77,19 @@ For example, pymakr-1.1.6 and Visual Studio 1.52 work, but 1.53 doesn't.
 * Install Jupyter Notebook
   * Windows10
   * Python 3.8.8
-    * python -m pip install jupyter
-    * pip install --upgrade jupyter_client
-    * pip install jupyter_micropython_kernel
-    * jupyter kernelspec list
-    * jupyter notebook
+    ```
+    python -m pip install jupyter
+    pip install --upgrade jupyter_client
+    pip install jupyter_micropython_kernel
+    jupyter kernelspec list
+    jupyter notebook
+    ```
 * The browser will start
 * Select “MicroPython – USB” from New at the top right of the page
 * Enter the following command in a cell of the new page
-  * %serialconnect to –port=COMx –baud=115200
+  ```
+  %serialconnect to –port=COMx –baud=115200
+  ```
 * MicroPython code can be executed in cells
 
   <img src="uploads/fe2045329818b12e250c5179e00db775/image.png"><BR>
