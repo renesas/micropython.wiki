@@ -4,6 +4,8 @@
 * 他のボードではUSBディスクとして認識されるものもありますが、EK-RA6M2ではUSBディスクの機能は実装されていません。
 
 ![image](uploads/8404fbed0df354b19080946018e55112/image.png)
+
+
 ![P.11_図](uploads/55568c19f9802e370075b975b5dc5fac/P.11_図.PNG)
 
 ## EK-RA6M2ボードの機能割り当て表1 – URAT/SPI/I2C
