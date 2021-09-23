@@ -53,17 +53,31 @@
 
 * Use the ampy command from the host
 
+  ```
+  ampy -p COM6 get main.py
+  ```
+
   <img src="uploads/ab6be089b8c4efd9153cb245d114242b/image.png"><BR>
 
   <img src="uploads/0d96673d2aa0b9e387ba2db6a92a2955/image.png"><BR>
 
-  <img src="uploads/5229dd0496186dc156e4ccb8091e6efc/image.png"><BR>
+* Install the ampy command on the host PC
+
+  ```
+  pip install adafruit-ampy 
+  ```
 
 * Upload / Download files from the host with PyMakr in Visual Studio Code
 
   <img src="uploads/89589b7a0aab741db7f630c9d642ff38/image.png">
 
 * Use the os module from the MicroPython console
+
+  ```Python
+  import os
+  os.listdir()
+  os.listdir('/flash')
+  ```
 
   <img src="uploads/c246a6a2eea92c8827edaa6b9347fc42/image.png"><BR>
 

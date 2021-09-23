@@ -56,14 +56,28 @@
 
 * ホストからampyコマンドを使用する
 
+  ```
+  ampy -p COM6 get main.py
+  ```
+
   ![image](uploads/a3502ab0173c1c5dda3a83082e240709/p28.png)  
 
 * ampyコマンドをホストにインストールする
-  * pip install adafruit-ampy 
+
+  ```
+  pip install adafruit-ampy 
+  ```
+
 * ホストからVisual Studio CodeのPyMakrでファイルをUpload/Downloadする
 
   ![image](uploads/fbdb6fddb0c823bd1ebf149de4a1e3ed/p28_2.png)
 
 * MicroPythonのコンソールからosモジュールを使用する
+
+  ```Python
+  import os
+  os.listdir()
+  os.listdir('/flash')
+  ```
 
   ![image](uploads/ca2064190b8505bd8869959c10d882f8/p28_3.png)
