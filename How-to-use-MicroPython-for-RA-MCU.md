@@ -53,7 +53,14 @@
 
 * Select a target device and program firmware hex file
 
-  <img src="uploads/a8ca9ab93254ff63c83fe754f9c69d3d/image.png" width=480px>
+  |     BOARD   |    DEVICE    |
+  |-------------|--------------|
+  |RA4M1 Clicker|   R7FA4M1AB  |
+  | EK-RA6M2    |   R7FA6M2AF  |
+  | EK-RA4M1    |   R7FA4M1AB  |
+  | EK-RA6M1    |   R7FA6M1AD  |
+  | EK-RA4W1    |   R7FA4W1AD  |
+
 
 * Program Device
 

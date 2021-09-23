@@ -39,7 +39,15 @@
 
 * ターゲットのデバイスを選択して ターゲットボード用のHEXファイル（firmware.hex）を指定します。
 
-  <img src="uploads/4a284fce4734d403c62187a5e66929a8/image.png" width=480px>
+
+  |     BOARD   |    DEVICE    |
+  |-------------|--------------|
+  |RA4M1 Clicker|   R7FA4M1AB  |
+  | EK-RA6M2    |   R7FA6M2AF  |
+  | EK-RA4M1    |   R7FA4M1AB  |
+  | EK-RA6M1    |   R7FA6M1AD  |
+  | EK-RA4W1    |   R7FA4W1AD  |
+
 
 * Program_Device のボタンを押して HEXファイルをターゲットデバイスに書き込みます。
 
