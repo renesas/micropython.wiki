@@ -1,8 +1,9 @@
-Welcome to the MicroPython for RA MCU!
+## Welcome to the MicroPython for RA MCU!
 ( [English](https://github.com/renesas/micropython/wiki) )
 ( [日本語](https://github.com/renesas/micropython/wiki/%E3%83%9B%E3%83%BC%E3%83%A0) )
 
-<span style="color: red;"> __As of 23rd Sep, the latest code for RA after v1.16 is merged in the "ra-development-v1.14" branch. Please refer the "ra-development-v1.14" branch.__</span>
+## Announcement
+_As of 23rd Sep, the latest code for RA after v1.16 is merged in the "ra-development-v1.14" branch. Please refer the "ra-development-v1.14" branch._
 
 ## Outline
 * MicroPython runs on Renesas RA Family microcontroller boards.
