@@ -2,6 +2,19 @@
 
 * REPL(Read Evaluate Print Loop )プロンプトからノンブロッキングでキー入力し、それを表示します。
 
-![image](uploads/3f20f26d89ae681ac1b4e90e7e6bf189/image.png)
+```Python
+from sys import stdin, stdout
+from select import poll, POLLIN
+
+poller = poll()
+poller.register(stdin, POLLIN)
+
+while True:
+    for k, ev in poller.poll(10):
+        c = stdin.read(1)
+        n = stdout.write(c)
+        if c == "\r":
+            stdout.write("\n")
+```
 
 ![image](uploads/c872da03cbdc21f40a97b1c8719168a2/image.png)
