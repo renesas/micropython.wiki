@@ -6,7 +6,8 @@
 ![image](uploads/8404fbed0df354b19080946018e55112/image.png)
 
 
-![p11-fig-jp.png](uploads/p11-fig-jp.png)
+![p11_fig_jp.png](uploads/p11_fig_jp.png)
+
 
 ## EK-RA6M2ボードの機能割り当て表1 – URAT/SPI/I2C
 
