@@ -6,8 +6,8 @@
         ```DOS.bat
         git submodule update --init --recursive
         ```
+    <!--- In case of v1.14
     * Change PROG definition in mpy-cross/Makefile:
-
         from
         ```
         PROG = mpy-cross
@@ -16,6 +16,7 @@
         ```
         PROG = mpy-cross.exe
         ```
+    --->
     * Build mpy-cross.exe:
         ```
         make -C mpy-cross
