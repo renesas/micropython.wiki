@@ -1,7 +1,21 @@
 # MicroPython for RA MCU
 * It is a port of MicroPython to the Renesas RA MCU.
-  * Supports RA4M1 and RA6M2 (RA4W1 and RA6M1 have not been tested)
-  * The target boards are [RA4M1 Clicker board](https://www.mikroe.com/ra4m1-clicker) and [EK-RA6M2 board](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m2-ra6m2-mcu-group-evaluation-board).
+  * Supports 
+  [RA4M1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra4m1-32-bit-microcontrollers-48mhz-arm-cortex-m4-and-lcd-controller-and-cap-touch-hmi)
+  (48MHz Arm Cortex-M4) 
+  and 
+  [RA6M2](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra6m2-32-bit-microcontrollers-120mhz-medium-size-memory-integration-and-ethernet)
+  (120MHz Arm Cortex-M4)
+  * The target boards are [RA4M1 Clicker](https://www.mikroe.com/ra4m1-clicker) board and [EK-RA6M2](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m2-ra6m2-mcu-group-evaluation-board) board.
+  * It is ported on 
+  [EK-RA4W1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra4w1-evaluation-kit-ra4w1-mcu-group) board of 
+  [RA4W1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra4w1-low-energy-single-chip-32-bit-microcontrollers-48mhz-bluetooth-50)
+  (48MHz Arm Cortex-M4)
+  and 
+  [EK-RA6M1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m1-evaluation-kit-ra6m1-mcu-group) board of 
+  [RA6M1](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra6m1-32-bit-microcontrollers-120mhz-optimized-entry-point-ra6-series)
+  (120MHz Arm Cortex-M4), 
+  however it has not been tested.
 * The ported functionality is part of the implementation for pyboard.
   * For details on how to use it, refer to the HTML document in release assets. 
   * rab module for RA board is defined as alias of pyb module.

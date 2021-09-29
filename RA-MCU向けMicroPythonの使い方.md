@@ -1,6 +1,22 @@
 * MicroPythonの実装をRenesas RA MCUに移植したものです。
-  * RA4M1およびRA6M2をサポートしています（RA4W1およびRA6M1は未テスト)
-  * 対象のボードは、[RA4M1_Clicker](https://www.mikroe.com/ra4m1-clicker)ボード、[EK-RA6M2](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m2-ra6m2-mcu-group-evaluation-board)ボードです。
+  * [RA4M1](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra4m1-32-bit-microcontrollers-48mhz-arm-cortex-m4-and-lcd-controller-and-cap-touch-hmi)
+  (48MHz Arm Cortex-M4)
+  および
+  [RA6M2](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra6m2-32-bit-microcontrollers-120mhz-medium-size-memory-integration-and-ethernet)
+  (120MHz Arm Cortex-M4)
+  をサポートしています。
+  * 対象のボードは、
+  [RA4M1_Clicker](https://www.mikroe.com/ra4m1-clicker)ボード、
+  [EK-RA6M2](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m2-ra6m2-mcu-group-evaluation-board)ボードです。
+  * [RA4W1](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra4w1-low-energy-single-chip-32-bit-microcontrollers-48mhz-bluetooth-50)
+  (48MHz Arm Cortex-M4)
+  の[EK-RA4W1](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra4w1-evaluation-kit-ra4w1-mcu-group)ボード
+  および
+  [RA6M1](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra6m1-32-bit-microcontrollers-120mhz-optimized-entry-point-ra6-series)
+  (120MHz Arm Cortex-M4)
+  の
+  [EK-RA6M1](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m1-evaluation-kit-ra6m1-mcu-group)
+  ボードにも移植してありますが、未テストです。
 * 移植した機能は pyboard の一部です。
   * 使い方の詳細については、リリースアセットのHTMLドキュメントを参照ください
   * RA board用のrabモジュールはpybモジュールの別名として定義されています。
