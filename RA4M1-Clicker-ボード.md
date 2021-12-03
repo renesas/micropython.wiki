@@ -5,7 +5,7 @@
 
 ![image](uploads/a3b8c099fdb0350de8b90edba2a9e2e5/image.png) 
 
-![image](uploads/46850ee7217b5555fb7bdcc2e7f17038/P.7_図.PNG)
+![image](uploads/46850ee7217b5555fb7bdcc2e7f17038/image.png)
 
 ## RA4M1 Clicker ピン情報
 ![image](uploads/3339db0f48126679ec3aecf62d7d142f/image.png)
