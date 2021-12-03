@@ -35,11 +35,13 @@
 
   <img src="uploads/4f57d3353a97645bb3f18cb3baf6bbb1/image.png">
 
+<!--
   OR
 
   <img src="uploads/4f327eb6ff1dbfa7c45c1c540b05dbba/image.png">
   
   Note that this type requires soldering of the connection cable.
+-->
 
 <!--
   <img src="uploads/usb-serial-image.png" width=480px>

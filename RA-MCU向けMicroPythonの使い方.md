@@ -33,7 +33,11 @@
 
 * USBシリアル変換_ケーブル  
 
-  <img src="uploads/4f57d3353a97645bb3f18cb3baf6bbb1/image.png">　あるいは　<img src="uploads/4f327eb6ff1dbfa7c45c1c540b05dbba/image.png"> <img src="uploads/e4810868b0d20251c5b15d0d2813875e/image.png">
+  <img src="uploads/4f57d3353a97645bb3f18cb3baf6bbb1/image.png">
+  
+<!--
+あるいは　<img src="uploads/4f327eb6ff1dbfa7c45c1c540b05dbba/image.png"> <img src="uploads/e4810868b0d20251c5b15d0d2813875e/image.png">
+-->
 
 * その他ガジェット  
   * MAX7129_8x8_LED_Matrixボード  
