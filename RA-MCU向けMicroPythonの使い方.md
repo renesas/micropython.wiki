@@ -18,7 +18,7 @@
   [EK-RA6M1](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ek-ra6m1-evaluation-kit-ra6m1-mcu-group)
   ボードにも移植してありますが、未テストです。
 * 移植した機能は pyboard の一部です。
-  * 使い方の詳細については、リリースアセットのHTMLドキュメントを参照ください
+  * 使い方の詳細については、リリースページの[HTMLドキュメント](https://github.com/renesas/micropython/releases/download/v1.16-ra-1.0.0/html-v1.16-ra-1.0.0.zip)を参照ください
   * RA board用のrabモジュールはpybモジュールの別名として定義されています。
   * ただし、Hardware Timer, PWM(Servo), USB, CAN, WDT...は未実装です。
   * Pyboardの一部のモジュールのパラメータが実装できていないものがあります。
@@ -41,7 +41,7 @@
   * ...  
 
 ## ファームウェアの書き込み方法
-* リリースアセットからプリビルドされたイメージファイル（Hexファイル）をダウンロードします。
+* [リリースページ](https://github.com/renesas/micropython/releases/tag/v1.16-ra-1.0.0)から[プリビルドされたイメージファイル（Hexファイル）](https://github.com/renesas/micropython/releases/download/v1.16-ra-1.0.0/prebuild-images-v1.16-ra-1.0.0.zip)をダウンロードします。
 
 * [J-Link Software and Documentation pack](https://www.segger.com/downloads/jlink/)をダウンロードして_PCにインストールします。
 
