@@ -55,7 +55,7 @@ In addition to TeraTerm, Visual Studio Code and Pymakr extension can also be use
 The latest version is probably fine
   * https://nodejs.org/ 
 * Install the Pymakr extension in Visual Studio Code
-  * Click the extended menu icon at the bottom left and enter Pymakr in the search field for EXTENSIONS: MARKET PLACE to install
+  * Click the extended menu icon at the left menu and enter Pymakr in the search field for EXTENSIONS: MARKET PLACE to install
 * Open Device Manager on Windows and confirm USB-to-Serial Comm port manufacturer name to connect the target board. 
   <img src="uploads/pymakr-device-manager.png">
 * Register the manufacturer name in the Pymakr extension file
