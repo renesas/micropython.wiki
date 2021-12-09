@@ -49,29 +49,63 @@
 * Both software I2C / SPI / Timer and hardware I2C / SPI / Timer are available on the EK-RA6M2.
 
 # File operations
-* When using a Python module in a separate file, it is necessary to copy the Python module file to the target board in advance. In that case, use the “ampy” command or PyMakr of Visial Studio Code.
+When using a Python module in a separate file, it is necessary to copy the Python module file to the target board in advance. In that case, use the “ampy” command or Pymakr of Visial Studio Code.
 
-* Use the ampy command from the host
+## Using ampy command
+* To install the ampy command on host PC
+
+  ```
+  pip install adafruit-ampy
+  ```
+
+* How to use the ampy command to get file contents from the host PC
 
   ```
   ampy -p COM6 get main.py
-  ```
-
-  <img src="uploads/ab6be089b8c4efd9153cb245d114242b/image.png"><BR>
-
-  <img src="uploads/0d96673d2aa0b9e387ba2db6a92a2955/image.png"><BR>
-
-* Install the ampy command on the host PC
+  # main.py -- put your code here!
 
   ```
-  pip install adafruit-ampy 
+
+  The contents will be displayed to the standard output. If you want to save the contents to a file, you need to redirect to the file like below.
+
+  ```
+  ampy -p COM6 get main.py > main.py
   ```
 
-* Upload / Download files from the host with PyMakr in Visual Studio Code
+## Using Pymaker of Visual Studio Code
+To use Pymaker of Visual Studio Code, some software installations and setups are needed for Nodejs, Visual Studio Code and Pymakr extension.
+Please refer to [Install Visual Studio Code + Pymakr](https://github.com/renesas/micropython/wiki/Edit-and-Execute-program#install-visual-studio-code--pymakr) section in Edit and Execute program and install them before try followings.
 
-  <img src="uploads/89589b7a0aab741db7f630c9d642ff38/image.png">
+* You have to an open folder for download/upload with the target board. Click "EXPLORER" at left-top in Visual Studio Code. Click "Open Folder" and create a new folder, for example "C:\\pymakr-sample":
 
-* Use the os module from the MicroPython console
+  <img src="uploads/pymakr-explorer.png">  
+
+* If the following dialog appears, click "Yes" button:
+
+  <img src="uploads/pymakr-trust.png">  
+
+* Then PYMAKR-SAMPLE folder is opened in the EXPLORER view:
+
+  <img src="uploads/pymakr-open-folder.png">  
+
+* To download files from the target board to host PC, click "Download" in Pymakr menu.  If "Do you want to download these files into your project..." is displayed, select "Yes" in the confirmation box at the top of the screen.
+
+  <img src="uploads/pymakr-download-ask.png">  
+
+* Then boot.py and main.py are downloaded into "C:\pymakr-sample" folder:
+
+  <img src="uploads/pymakr-download.png">  
+
+* To run a python program, create a new python file "test.py" and click "Run" in Pymakr menu:
+
+  <img src="uploads/pymakr-run.png">  
+
+* To upload files from hostPC to the target board, click "Upload" in Pymakr menu:
+
+  <img src="uploads/pymakr-upload.png">  
+
+
+## Use the os module from the MicroPython console
 
   ```Python
   import os

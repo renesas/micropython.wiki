@@ -19,7 +19,7 @@ while True:
 
   ![image](uploads/a0e89fdd2388b1b3aad564a211ec81de/image.png)
 
-# Note: about REPL
+# Copy and paste in REPL prompt
 * When copy and paste an indented program, it is convenient to press Ctrl-E and then Paste.
 * Run the program with Ctrl-D.
 * Stop the program with Ctrl-C.
@@ -30,10 +30,10 @@ while True:
 # Storage
 * In the implementation of the target board, the built-in Flash and SD card can be used as storage.
 * Built-in flash
-  * RA4M1 Clicker 0x00037000 to 36KB, EK-RA6M2 0x000E0000 to 128K
-* At startup, it becomes the default folder of "/ flash", and after initialization, two files, boot.py and main.py, are placed.
+  * RA4M1 Clicker 0x00037000 to 36KB, EK-RA6M2 0x000E0000 to 256KB
+* At startup, it becomes the default folder of "/flash", and after initialization, two files, boot.py and main.py, are placed.
   * You can run the program at startup by updating main.py.
-* To use the SD card, you need to connect the SD card separately. (Details will be explained separately). In that case, the "/ sd" folder will be the default folder.
+* To use the SD card, you need to connect the SD card separately. (Details will be explained separately). In that case, the "/sd" folder will be the default folder.
 
 ```Python
 import os
@@ -42,33 +42,49 @@ os.listdir('/')
 
   <img src="uploads/869aa3b9cb695deaf08ccd1232856bd6/image.png">
 
-# Program editing with Visual Studio Code + PyMakr
-* In addition to TeraTerm, Visual Studio Code Plus extension PyMakr can also be used to edit MicroPython programs.
+# Program editing with Visual Studio Code + Pymakr
+In addition to TeraTerm, Visual Studio Code and Pymakr extension can also be used to edit MicroPython programs.
 
-  <img src="uploads/f12171e53ac51c4b9867497eb253fa1f/image.png">
+  <img src="uploads/f12171e53ac51c4b9867497eb253fa1f/image.png">  
+  
 
-# Install Visual Studio Code + PyMakr
+## Install Visual Studio Code + Pymakr
 * Install Visual Studio Code
-  * https://visualstudio.microsoft.com/ja/ 
-* Install Nodejs (6.9.5 or later) Maybe the latest version is fine
-  * https://nodejs.org/en/ 
-* Install the PyMaker plugin in Visual Studio Code
-  * Click the extended menu icon at the bottom left and enter PyMakr in the search field for EXTENSIONS: MARKET PLACE to install
-* Register the COM port of the target board in the PyMaker plug-in
-  * In the View – Command Palette menu, select PyMakr – Global settings and set the COM port to xxxx for “address”: “xxxx” in the pimakr.json file.
-* PyMaker extension often doesn't work with certain versions of Visual Studio, so you need to check, such as google.
-For example, pymakr-1.1.6 and Visual Studio 1.52 work, but 1.53 doesn't.
+  * https://visualstudio.microsoft.com/
+* Install Nodejs (16.9.5 or later)  
+The latest version is probably fine
+  * https://nodejs.org/ 
+* Install the Pymakr extension in Visual Studio Code
+  * Click the extended menu icon at the bottom left and enter Pymakr in the search field for EXTENSIONS: MARKET PLACE to install
+* Open Device Manager on Windows and confirm USB-to-Serial Comm port manufacturer name to connect the target board. 
+  <img src="uploads/pymakr-device-manager.png">
+* Register the manufacturer name in the Pymakr extension file
+  * In the "Command Palette..." of View menu, select "Pymakr > Global settings" and insert the manufacturer name to the top of the list for "autoconnect_comport_manufacturers" in the pymakr.json file.
+  * For example, if you want to connect the "Prolific" comport in the Device Manager, insert "Prolific" to the top of the list as follows:
+  <img src="uploads/pymakr-manufacturers.png">
+<!--
+* Register the COM port of the target board in the Pymakr plug-in
+  * In the View – Command Palette menu, select Pymakr – Global settings and set the COM port to xxxx for “address”: “xxxx” in the pimakr.json file.
+-->
+* Click "Pymakr Console" in Pymakr menu at left-bottom or restart Visual Studio Code, then COM port is automatically searched and connected:  
+  <img src="uploads/pymakr-autoconnect.png">
+* _Please refer to [File operations in MicroPython Library](https://github.com/renesas/micropython/wiki/MicroPython-Library#file-operations) for file operations such as "Donwload" to hostPC and "Upload" from hostPC._  
 
-# PyMakr – Global settings
+* _Pymakr extension often doesn't work with certain versions of Visual Studio, so you need to check, such as google.
+For example, pymakr-1.1.6 and Visual Studio 1.52 work, but 1.53 doesn't._
+
+<!--
+# Pymakr – Global settings
 
   <img src="uploads/30886249a458ed054adf319f5394d3b2/image.png">
+-->
 
-# PyMakr Tips
-* The PyMakr files are located in the following folders.
-  * C:\Users\xxxxxxx\.vscode\extensions\pycom.pymakr-1.1.6
-* The PyMakr configuration file is located in the following folder.
-  * C:\Users\xxxxxx\.AppData\Roaming\Code\User
-* If the COM port connection is interrupted in a Windows environment, Comment out 4 lines from the line 139 of C: \ Users \ username \ .vscode \ extensions \ pycom.pymakr-1.1.6 \ lib (and \ src) \ connections \ pyserial.js. 
+## Pymakr Tips
+* The Pymakr files are located in the following folders.
+  * C:\Users\username\\.vscode\extensions\pycom.pymakr-1.1.16
+* The Pymakr configuration file is located in the following folder.
+  * C:\Users\username\\.AppData\Roaming\Code\User
+* If the COM port connection is interrupted in a Windows environment, Comment out 4 lines from the line 186 of C:\Users\username\\.vscode\extensions\pycom.pymakr-1.1.16\lib\connections\pyserial.js. 
 * If Upload fails, set upload_chunk_size from 512 to 256 in config.js.
 
   <img src="uploads/ca02f9a4315165a790099426246488f4/image.png">
