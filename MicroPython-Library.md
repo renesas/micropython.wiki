@@ -74,7 +74,7 @@ When using a Python module in a separate file, it is necessary to copy the Pytho
 
 ## Using Pymaker of Visual Studio Code
 To use Pymaker of Visual Studio Code, some software installations and setups are needed for Nodejs, Visual Studio Code and Pymakr extension.
-Please refer to [Install Visual Studio Code + Pymakr](https://github.com/renesas/micropython/wiki/Edit-and-Execute-program#install-visual-studio-code--pymakr) section in Edit and Execute program and install them before try followings.
+Please refer to [Program editing with Visual Studio Code + Pymakr](https://github.com/renesas/micropython/wiki/Edit-and-Execute-program#program-editing-with-visual-studio-code--pymakr) section in Edit and Execute program and install them before try followings.
 
 * You have to an open folder for download/upload with the target board. Click "EXPLORER" at left-top in Visual Studio Code. Click "Open Folder" and create a new folder, for example "C:\\pymakr-sample":
 
