@@ -61,13 +61,28 @@ The latest version is probably fine
 * Register the manufacturer name in the Pymakr extension file
   * In the "Command Palette..." of View menu, select "Pymakr > Global settings" and insert the manufacturer name to the top of the list for "autoconnect_comport_manufacturers" in the pymakr.json file.
   * For example, if you want to connect the "Prolific" comport in the Device Manager, insert "Prolific" to the top of the list as follows:
-  <img src="uploads/pymakr-manufacturers.png">
+ <img src="uploads/pymakr-manufacturers.png">
 <!--
 * Register the COM port of the target board in the Pymakr plug-in
   * In the View – Command Palette menu, select Pymakr – Global settings and set the COM port to xxxx for “address”: “xxxx” in the pimakr.json file.
 -->
 * Click "Pymakr Console" in Pymakr menu at left-bottom or restart Visual Studio Code, then COM port is automatically searched and connected:  
   <img src="uploads/pymakr-autoconnect.png">
+
+* If you want to connect manually, specify "COM9" for "address" and "false" for "auto_connect", then click "Pymakr Console" in Pymakr menu to connect/disconnect.
+  ```
+    ...
+    "address": "COM9",
+    ...
+    ...
+    "auto_connect": false,
+    ...
+
+  ```
+
+<!--
+* _Usually you do not need to specify "sync_folder". When "sync_fodler" is not specifed, "/flash" on the target board is treated as the default project folder and the project folder opened in Visual Studio Code on the host PC is treated as the default project folder.  If "/flash" is specified for "sync_folder", you need to create "/flash/flash" folder on the target board and to create /your project folder/flash on the host PC._
+-->
 * _Please refer to [File operations in MicroPython Library](https://github.com/renesas/micropython/wiki/MicroPython-Library#file-operations) for file operations such as "Donwload" to hostPC and "Upload" from hostPC._  
 
 * _Pymakr extension often doesn't work with certain versions of Visual Studio, so you need to check, such as google.
@@ -79,15 +94,20 @@ For example, pymakr-1.1.6 and Visual Studio 1.52 work, but 1.53 doesn't._
   <img src="uploads/30886249a458ed054adf319f5394d3b2/image.png">
 -->
 
+<!--
 ## Pymakr Tips
 * The Pymakr files are located in the following folders.
   * C:\Users\username\\.vscode\extensions\pycom.pymakr-1.1.16
 * The Pymakr configuration file is located in the following folder.
   * C:\Users\username\\.AppData\Roaming\Code\User
 * If the COM port connection is interrupted in a Windows environment, Comment out 4 lines from the line 186 of C:\Users\username\\.vscode\extensions\pycom.pymakr-1.1.16\lib\connections\pyserial.js. 
-* If Upload fails, set upload_chunk_size from 512 to 256 in config.js.
 
   <img src="uploads/ca02f9a4315165a790099426246488f4/image.png">
+-->
+
+<!--
+* If Upload fails, set upload_batch_size from 512 to 256 in config.js.
+-->
 
 # Edit a program in Jupyter Notebook
 * Install Jupyter Notebook
