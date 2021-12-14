@@ -42,7 +42,7 @@ os.listdir('/')
 
   <img src="uploads/869aa3b9cb695deaf08ccd1232856bd6/image.png">
 
-# Program editing with Visual Studio Code + Pymakr
+# <a name="program-editing-with-visual-studio-code-pymakr"></a>Program editing with Visual Studio Code + Pymakr
 In addition to TeraTerm, Visual Studio Code and Pymakr extension can also be used to edit MicroPython programs.
 
   <img src="uploads/f12171e53ac51c4b9867497eb253fa1f/image.png">  
