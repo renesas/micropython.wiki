@@ -85,10 +85,10 @@ The latest version is probably fine
 -->
 * _Please refer to [File operations in MicroPython Library](https://github.com/renesas/micropython/wiki/MicroPython-Library#file-operations) for file operations such as "Donwload" to hostPC and "Upload" from hostPC._  
 
+<!--
 * _Pymakr extension often doesn't work with certain versions of Visual Studio, so you need to check, such as google.
 For example, pymakr-1.1.6 and Visual Studio 1.52 work, but 1.53 doesn't._
 
-<!--
 # Pymakr – Global settings
 
   <img src="uploads/30886249a458ed054adf319f5394d3b2/image.png">

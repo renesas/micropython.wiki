@@ -1,3 +1,4 @@
+# MicroPython Library
 * There are two types of modules (function and class libraries) built into MicroPython.
   * An implementation of a subset of standard Python functionality
     * Standard Python (called CPython) module names and module names with ‘u’ at the beginning (eg os and uos)
@@ -56,6 +57,26 @@ When using a Python module in a separate file, it is necessary to copy the Pytho
 
   ```
   pip install adafruit-ampy
+  ```
+
+* How to use the ampy command to run PC-local-file from Command Prompt of the host PC
+
+  ```
+  echo print("test.py is running.") > test.py
+  ampy -p COM6 run test.py
+  test.py is running.
+  
+  ```
+
+* How to use the ampy command to download PC-local-file from Command Prompt of the host PC
+
+  ```
+  ampy -p COM6 put test.py
+  ampy -p COM6 ls /flash
+  /flash/boot.py
+  /flash/main.py
+  /flash/project.pymakr
+  /flash/test.py
   ```
 
 * How to use the ampy command to get file contents from the host PC

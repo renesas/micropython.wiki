@@ -1,4 +1,4 @@
-## MicroPython ライブラリ
+# MicroPython ライブラリ
 * MicroPython に組み込まれているモジュール(関数とクラスのライブラリ)は大きく２つあります
   * 標準Pythonの機能のサブセットを実装したもの
     * 標準Python(CPythonと呼んでいる)のモジュール名とモジュール名の先頭に’u’をつけたモジュール名(例. osとuos)
@@ -15,7 +15,7 @@
   * MicroPython に組み込まれているモジュールの詳細は、以下のurlを参照ください
     * https://micropython-docs-ja.readthedocs.io/ja/latest/library/index.html
 
- ## RA MCUに固有のモジュール
+ # RA MCUに固有のモジュール ("rab"モジュールは、"pyb"のaliasになっています)
 | Pybモジュールクラス | Rabモジュールクラス | 概要 |
 | ------ | ------ | ------ |
 | Accel | 未実装 | 加速度センサー |
@@ -38,7 +38,7 @@
 | USB_HID | 未実装    | USB Human Interface Device (HID) |
 | USB_VCP | 未実装    | USB仮想COMポート |
 
-## MicroPython ライブラリの補足
+# MicroPython ライブラリの補足
 * ソフトウェアTimer: 定義は、1msのSystickをもとに1ms毎に登録したタスクを実行するかどうかを決定する機能
 * ハードウェアTimer: RA MCUのAGTの２チャンネルで、周期タイマーで登録したタスクを実行する機能
 
@@ -51,26 +51,79 @@
 * RA4M1 Clickerでは、ソフトウェアTimerとソフトウェアI2Cのみ。SPIはソフトウェア、ハードウェアを利用できます。
 * EK-RA6M2では、ソフトウェアI2C/SPI/TimerとハードウェアI2C/SPI/Timerの両方が利用できます。
 
-## ファイル操作
-* 別ファイルのPythonのモジュールを利用する場合には、Pythonのモジュールファイルをあらかじめターゲットボードにコピーしておく必要がある。その場合は、ampyコマンドやVisial Studio CodeのPyMakrなどを利用する
+# ファイル操作
+* 別ファイルのPythonモジュールを利用する場合、あらかじめPythonモジュールファイルをターゲットボードにダウンロードが必要です。その場合は、ampyコマンドやVisial Studio CodeのPyMakrなどを利用します。
 
-* ホストからampyコマンドを使用する
-
-  ```
-  ampy -p COM6 get main.py
-  ```
-
-  ![image](uploads/a3502ab0173c1c5dda3a83082e240709/p28.png)  
-
+## ampyコマンドの利用
 * ampyコマンドをホストにインストールする
 
   ```
   pip install adafruit-ampy 
   ```
 
-* ホストからVisual Studio CodeのPyMakrでファイルをUpload/Downloadする
+* ホストPCのコマンドプロンプトからPC上のtest.pyをターゲットボードで実行する方法
 
-  ![image](uploads/fbdb6fddb0c823bd1ebf149de4a1e3ed/p28_2.png)
+  ```
+  echo print("test.py is running") > test.py
+  ampy -p COM6 run test.py
+  test.py is running.
+
+  ```
+
+* ホストPCのコマンドプロンプトからPC上のtest.pyをターゲットボードへダウンロードする方法
+
+  ```
+  ampy -p COM6 put test.py
+  ampy -p COM6 ls /flash
+  /flash/boot.py
+  /flash/main.py
+  /flash/project.pymakr
+  /flash/test.py
+  ```
+
+* ホストPCのコマンドプロンプトからボード上のファイルをgetする方法
+
+  ```
+  ampy -p COM6 get main.py
+  # main.py -- put your code hear!
+
+  ```
+
+  ファイルの内容は標準出力に表示されます。内容をファイルに保存したい場合にはリダイレクトしてください。
+
+  ```
+  ampy -p COM6 get main.py > main.py
+  ```
+
+## Visual Studio CodeのPymakrを利用
+Visual Studio CodeのPymakrを利用するには、Nodejs, Visual Studio Code, Pymakr拡張機能をインストールして設定が必要です。以下の操作を試す前に、"プログラム編集、実行"ページの[Visual Studio Code + Pymakrによるプログラム編集](https://github.com/renesas/micropython/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E7%B7%A8%E9%9B%86%E3%80%81%E5%AE%9F%E8%A1%8C#visual-studio-code--pymakr%E3%81%AB%E3%82%88%E3%82%8B%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E7%B7%A8%E9%9B%86)
+を参照してインストールと設定を行ってください。
+
+* "Download"と"Upload"用のフォルダーをオープンします。Visual Studio Codeの左上にある"EXPLORER"をクリックします。"Open Folder"をクリックして、新しいフォルダとして例えば"C:\\pymakr-sample"を作成します。
+
+  <img src="uploads/pymakr-explorer.png">  
+
+* 次のようなダイアログが表示されたら"Yes"ボタンをおします。
+
+  <img src="uploads/pymakr-trust.png">  
+
+* EXPLORERビューにPYMAKR-SAMPLEフォルダが表示されます。
+
+  <img src="uploads/pymakr-open-folder.png"> 
+
+* ターゲットボードからホストPCへファイルをダウンロードするには、Pymakrメニューの"Download"をクリックします。"Do you want to download these files into your project..."と表示されたら、画面上部の確認ボックスの"Yes"を選択します。
+
+  <img src="uploads/pymakr-download-ask.png">  
+
+* すると、boot.pyとmain.py"がC:\pymakr-sample"フォルダにダウンロードされます。
+
+* Pythonプログラムを実行するには、Pythonプログラムを作成し（例えばtest.py)、Pymakrメニューの"Run"をクリックします。
+
+  <img src="uploads/pymakr-run.png">  
+
+* ホストPCからターゲットボードにファイルをuploadするには、Pymakrメニューの"Upload"をクリックします。
+
+  <img src="uploads/pymakr-upload.png"> 
 
 * MicroPythonのコンソールからosモジュールを使用する
 
