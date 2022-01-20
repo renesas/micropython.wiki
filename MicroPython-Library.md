@@ -15,7 +15,7 @@
   <img src="uploads/1e4e58fe73d27b596b1fcaf58fc9986d/image.png">
 
 * For more information on the modules built into MicroPython, see the url below
-  * https://micropython-docs-ja.readthedocs.io/ja/latest/library/index.html 
+  * https://docs.micropython.org/en/latest/library/index.html
 
 # Module specific to RA MCU (“rab” module – alias of “pyb”)
 | Pyb module | Rab module | description |
