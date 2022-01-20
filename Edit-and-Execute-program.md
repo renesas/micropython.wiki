@@ -66,6 +66,7 @@ The latest version is probably fine
 * Register the COM port of the target board in the Pymakr plug-in
   * In the View – Command Palette menu, select Pymakr – Global settings and set the COM port to xxxx for “address”: “xxxx” in the pimakr.json file.
 -->
+  
 * Click "Pymakr Console" in Pymakr menu at left-bottom or restart Visual Studio Code, then COM port is automatically searched and connected:  
   <img src="uploads/pymakr-autoconnect.png">
 
