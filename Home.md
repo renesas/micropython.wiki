@@ -3,7 +3,7 @@
 ( [日本語](https://github.com/renesas/micropython/wiki/%E3%83%9B%E3%83%BC%E3%83%A0) )
 
 ## Announcement
-_As of Dec. 3rd 2021, the latest code for RA after v1.16 is merged in the "ra-development-v1.14" branch. Please refer to the "ra-development-v1.14" branch._
+_As of Jan. 21st 2022, the latest code for RA is "ra-development-v1.18" branch._
 
 ## Outline
 * MicroPython runs on Renesas RA Family microcontroller boards.

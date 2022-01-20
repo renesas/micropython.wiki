@@ -29,16 +29,16 @@
         PATH="/c/Users/xxxxx/AppData/Local/Programs/Python/Python310/Scripts":"${PATH}"
         ```
     * Close "MSYS2 MinGW 64 bit" and run again.
-    * Make a clone of ra-development-v1.14 branch in local PC.
+    * Make a clone of ra-development-v1.18 branch in local PC.
         ```
-        $ git clone https://github.com/renesas/micropython.git -b ra-development-v1.14
+        $ git clone https://github.com/renesas/micropython.git -b ra-development-v1.18
         ```
     * Update submodules:
         ```
         $ cd micropython
         $ git submodule update --init
         ```
-    <!--- In case of v1.14
+    <!--- In case of v1.18
     * Change PROG definition in mpy-cross/Makefile:
         from
         ```
