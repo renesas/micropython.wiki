@@ -17,7 +17,7 @@
   (120MHz Arm Cortex-M4), 
   however it has not been tested.
 * The ported functionality is part of the implementation for pyboard.
-  * For details on how to use it, refer to [the HTML document](https://github.com/renesas/micropython/releases/download/v1.16-ra-1.0.0/html-v1.16-ra-1.0.0.zip) in release page. 
+  * For details on how to use it, refer to [the HTML document](https://github.com/renesas/micropython/releases/download/v1.18-ra-1.0.0/html-v1.18-ra-1.0.0.zip) in release page. 
   * rab module for RA board is defined as alias of pyb module.
   * However, Hardware Timer, PWM (Servo), USB, CAN, WDT… are not implemented yet.
   * The parameters of some modules of Pyboard may not be implemented.
@@ -55,7 +55,7 @@
 
 
 # How to program firmware on a target board
-* Download [pre-build image file](https://github.com/renesas/micropython/releases/download/v1.16-ra-1.0.0/prebuild-images-v1.16-ra-1.0.0.zip) in [release page](https://github.com/renesas/micropython/releases/tag/v1.16-ra-1.0.0).
+* Download [pre-build image file](https://github.com/renesas/micropython/releases/download/v1.18-ra-1.0.0/prebuild-images-v1.18-ra-1.0.0.zip) in [release page](https://github.com/renesas/micropython/releases/tag/v1.18-ra-1.0.0).
 
 * Download [J-Link Software and Documentation pack](https://www.segger.com/downloads/jlink/) and install it.
 
