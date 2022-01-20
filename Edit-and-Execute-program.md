@@ -61,7 +61,7 @@ The latest version is probably fine
 * Register the manufacturer name in the Pymakr extension file
   * In the "Command Palette..." of View menu, select "Pymakr > Global settings" and insert the manufacturer name to the top of the list for "autoconnect_comport_manufacturers" in the pymakr.json file.
   * For example, if you want to connect the "Prolific" comport in the Device Manager, insert "Prolific" to the top of the list as follows:
- <img src="uploads/pymakr-manufacturers.png">
+   <img src="uploads/pymakr-manufacturers.png">
 <!--
 * Register the COM port of the target board in the Pymakr plug-in
   * In the View – Command Palette menu, select Pymakr – Global settings and set the COM port to xxxx for “address”: “xxxx” in the pimakr.json file.
