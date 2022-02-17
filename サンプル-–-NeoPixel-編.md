@@ -25,7 +25,22 @@ chain.show(data)
 
 ![image](uploads/bec7818e2b39c67cbc9ff092af6f83a2/image.png)
 
-* NeoPixelのDataInピンをMCUのP101 (SPI-MOSI)ピンと接続、さらに5V, GNDを相互接続、合計3ピン接続します。
+* 予め、ampy などでws2812.pyをボードにUploadしておくか、 ws2812.pyの内容をコピー＆ペーストなどで実行してください。オリジナルファイルは、https://github.com/JanBednarik/micropython-ws2812 
+にあります。
+
+* EK-RA6M2の場合、以下のように接続します。
+  | NeoPixel-PIN | EK-RA6M2-PIN |
+  |-------------|-------------------|
+  | DataIn      | P101              |
+  | GND         | GND               |
+  | VCC         | 5V                |
+
+* RA4M1 Clickerの場合、以下のように接続します。
+  | NeoPixel-PIN | RA4M1 Clicker-PIN |
+  |-------------|-------------------|
+  | DataIn      | P101              |
+  | GND         | GND               |
+  | VCC         | 5V                |
 
 ### NeoPixelドライバの補足
 

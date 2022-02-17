@@ -22,9 +22,22 @@ chain.show(data)
 ```
 
 ![image](uploads/2d5970b85d2841c260c71bce7d7856bf/image.png)
-* NeoPixel's DataIn pin is connected to the MCU's P101 (SPI-MOSI) pin, and 5V and GND are interconnected, for a total of 3 pins.
 
+* You need to uplpad [ws2812.py](https://github.com/JanBednarik/micropython-ws2812) to the target board by ampy or copy & paste on REPL.
 
+* For EK-RA6M2, connect as followings:
+  | NeoPixel-PIN | EK-RA6M2-PIN |
+  |-------------|-------------------|
+  | DataIn      | P101              |
+  | GND         | GND               |
+  | VCC         | 5V                |
+
+* For RA4M1 Clicker, connect as followings:
+  | NeoPixel-PIN | RA4M1 Clicker-PIN |
+  |-------------|-------------------|
+  | DataIn      | P101              |
+  | GND         | GND               |
+  | VCC         | 5V                |
 
 ### Notes about NeoPixel driver
 

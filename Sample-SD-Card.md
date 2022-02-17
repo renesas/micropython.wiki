@@ -11,7 +11,26 @@ os.mount(sd, "/sd")
 os.listdir("/")
 ```
 
-* For EK-RA6M2: Connect SD-CS to P111, SD-MOSI to P101, SD-MISO to P100, SD-CLK to P102, SD-VCC to VCC, and SD-GND to GND.
-* For RA4M1 Clicker: Connect SD-CS to P103, SD-MOSI to P101, SD-MISO to P100, SD-CLK to P102, SD-VCC to VCC, and SD-GND to GND.
+* For EK-RA6M2, connect as followings:
+
+  | SD PIN    |  RA6M2 PIN |
+  |-----------|-------------------|
+  | CS        |  P111             |
+  | MOSI      |  P101             |
+  | MISO      |  P100             |
+  | CLK       |  P102             |
+  | VCC       |  VCC              |
+  | GND       |  GND              |
+
+* For RA4M1 Clicker, connect as followings:
+
+  | SD PIN    |  RA4M1 Cliker PIN |
+  |-----------|-------------------|
+  | CS        |  P103             |
+  | MOSI      | P101              |
+  | MISO      | P100              |
+  | CLK       | P102              |
+  | VCC       | VCC               |
+  | GND       | GND               |
 
 * Confirmed device: MH-SD Card Module
