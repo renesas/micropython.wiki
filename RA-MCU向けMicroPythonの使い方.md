@@ -66,7 +66,7 @@
   | EK-RA6M2    |   R7FA6M2AF  |
   | EK-RA4M1    |   R7FA4M1AB  |
   | EK-RA6M1    |   R7FA6M1AD  |
-  | EK-RA4W1    |   R7FA4W1AD  |
+  | EK-RA4W1    |   R7FA4W1AD2CNG  |
 
 
 * Program_Device のボタンを押して HEXファイルをターゲットデバイスに書き込みます。
