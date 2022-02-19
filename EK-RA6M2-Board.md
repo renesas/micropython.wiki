@@ -1,5 +1,12 @@
 # How to use on EK-RA6M2 board
-* Connect the P410 pin (J2-RXD0) of the EK-RA6M2 board to the USB serial receive pin, the P411 pin (J2-CTTS7) to the USB serial transmit pin, and the GND pin to each other, and connect the USB connector of the Window 10 PC. I will.
+* Connect the P410 pin (J2-RXD0 for UART1_RX) of the EK-RA6M2 board to the USB serial TX transmit pin, the P411 pin (J2-CTTS7 for UART1_RX) to the USB serial RX receive pin, and the GND pin to each other, and connect the USB connector of the Window 10 PC.
+
+  |  EK-RA6M2 board |  USB-Serial Conversion cable |
+  | :-:             | :-: |
+  | P410 (J2-RXD0 for UART1_RX)  | TX  |
+  | P411 (J2-CTTS7 for UART1_TX) | RX  |
+  | GND             | GND |
+
 * It is recognized as a USB serial device on the device manager port.
 * Some boards recognize it as a USB disk, but the EK-RA6M2 does not have the USB disk function.
 ![image](uploads/a140a649a54ee1874abba3f47e39008e/image.png)

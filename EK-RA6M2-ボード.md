@@ -1,5 +1,12 @@
 ## EK-RA6M2 ボードでの使い方 
-* EK-RA6M2ボードのP410ピン(J2-RXD0)をUSBシリアルの受信ピン、P411ピン(J2-CTTS7)をUSBシリアルの送信ピン、GNDピンを相互に接続し、Window 10 PCのUSBコネクタを接続します。
+* EK-RA6M2ボードのP410ピン(J2-RXD0 for UART1_RX)をUSBシリアルの送信ピン(TX)、P411ピン(J2-CTTS7 for UART1_TX)をUSBシリアルの受信ピン(RX)、GNDピンを相互に接続し、Window 10 PCのUSBコネクタを接続します。
+
+  |  EK-RA6M2 board |  USB-Serial Conversion cable |
+  | :-:             | :-: |
+  | P410 (J2-RXD0 for UART_RX)  | TX  |
+  | P411 (J2-CTTS7 for UART_TX) | RX  |
+  | GND             | GND |
+  
 * デバイスマネージャのポートでUSBシリアルデバイスとして認識されます。
 * 他のボードではUSBディスクとして認識されるものもありますが、EK-RA6M2ではUSBディスクの機能は実装されていません。
 
