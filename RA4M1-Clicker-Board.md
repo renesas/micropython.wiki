@@ -1,5 +1,12 @@
 # How to use on RA4M1 Clicker board
-* Connect the P401 pin of the RA4M1 Clicker board to the USB serial receive pin, the P402 pin to the USB serial transmit pin, and the GND pin to each other, and connect the USB connector of the Window 10 PC.
+* Connect the P402 pin (for UART2_RX) of the RA4M1 Clicker board to the USB serial transmit pin (TX), the P401 pin (for UART2_TX) to the USB serial receive pin (RX), and the GND pin to each other, and connect the USB connector of the Window 10 PC.
+
+  |  RA4M1 Clicker board |  USB-Serial Conversion cable |
+  | :-:             | :-: |
+  | P402 (for UART2_RX)  | TX  |
+  | P401 (for UART2_TX) | RX  |
+  | GND             | GND |
+
 * It is recognized as a USB serial device on the device manager port.
 * Some boards recognize it as a USB disk, but RA4M1 Clicker does not implement the USB disk function.
 

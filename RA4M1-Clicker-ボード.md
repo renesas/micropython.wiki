@@ -1,5 +1,12 @@
 ## RA4M1 Clicker ボードでの使い方
-* RA4M1 ClickerボードのP401ピンをUSBシリアルの受信ピン、P402ピンをUSBシリアルの送信ピン、GNDピンを相互に接続し、Window 10 PCのUSBコネクタを接続します。 
+* RA4M1 ClickerボードのP402ピン（UART2_RX）をUSBシリアルの送信ピン(TX)、P401ピン（UART2_TX）をUSBシリアルの受信ピン(RX)、GNDピンを相互に接続し、Window 10 PCのUSBコネクタを接続します。 
+
+  |  RA4M1 Clicker board |  USB-Serial Conversion cable |
+  | :-:             | :-: |
+  | P402 (for UART2_RX)  | TX  |
+  | P401 (for UART2_TX) | RX  |
+  | GND             | GND |
+
 * デバイスマネージャのポートでUSBシリアルデバイスとして認識されます。 
 * 他のボードではUSBディスクとして認識されるものもありますが、RA4M1 ClickerではUSBディスクの機能は実装されていません。 
 
