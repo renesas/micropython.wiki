@@ -21,6 +21,7 @@
   * [[Sample – REPL Prompt]]
 * [[Limitations]]
 * [[How to build]]
+* [[How to debug]]
 
 # ホーム
 * [[ホーム]]
@@ -45,3 +46,4 @@
   * [[サンプル – REPLプロンプト]]
 * [[制限事項など]]
 * [[ビルド方法]]
+* [[デバッグ方法]]
