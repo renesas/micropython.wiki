@@ -1,9 +1,9 @@
 # Debug of MicroPython executable file for RA
 1. For debugging on Windows 10, download and install Renesas [Flexible Software Package](https://www.renesas.com/software-tool/flexible-software-package-fsp).   
-1. After installing the FSP, start `e2 studio` of Renesas RA v3.5.0 in start menu.
+1. After installing the FSP, start "e2 studio" of Renesas RA v3.5.0 in start menu.
 1. Input workspace, for example, c:\e2ws_ra.
 1. Choose the menu File -> New -> Renesas C/C++ Project -> Renesas Debug.
-1. Choose `Renesas Debug Only Project` in New C/C++ Project window.
+1. Choose "Renesas Debug Only Project" in New C/C++ Project window.
   ![image](uploads/renesas-ra-debug-only-project.png)  
 
 1. Enter project name, for example ra6m2_ek_mpy,  in Debug Only window, then click Next.
@@ -13,10 +13,10 @@
 
     | Items   | Input   |
     | :- | :- |
-    |  Debug Hardware |  Select `J-Link ARM` for Hardware |
-    | Target Device   |  Specify `Target Device name` by referring below table. |
+    |  Debug Hardware |  Select "J-Link ARM" for Hardware |
+    | Target Device   |  Specify "Target Device name" by referring below table. |
     | Endian | Little |
-    | Device Executable | Specify `firmware.elf` built by how to build section.<br>DEBUG=1 must be specified when build. |
+    | Device Executable | Specify "firmware.elf" built by how to build section.<br>DEBUG=1 must be specified when build. |
 
 
     |     BOARD   |    Target Device   |
@@ -31,6 +31,6 @@
 
     ![image](uploads/device-firmware.png)  
 
-1. After connection of board with PC, click `Launch in Debug mode` icon. You can debug MicroPython executable.
+1. After connection of board with PC, click "Launch in Debug mode" icon. You can debug MicroPython executable.
 
     ![image](uploads/e2studio-debug-window.png)  
