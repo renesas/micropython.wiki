@@ -12,10 +12,13 @@
 * You can control the peripherals of RA Family and connected sensors by Python Programing Language.
 
 ## Contents
+* For the latest feature information of Renesas RA port, please refer to the docs/renesas-ra documents in the master branch.
+<!--
 * For the latest feature information of Renesas RA port, please refer to the tentatively created docs/renesas-ra [html](html/index.html) documents.
+-->
 
 ## v1.14 based information
-The following is the information based on pyboard module feature of v1.14.  Note that this is previous information.
+Below is the information based on pyboard module of v1.14.  Note that this is previous information.
 
 * [[How to use MicroPython for RA MCU]]
   * What to prepare
