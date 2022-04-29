@@ -4,7 +4,7 @@
 
 ## Announcement (Update 29 April 2022)
 * _As of April 29 2022, The Renesas RA port has been merged into [MicroPython](https://github.com/micropython/micropython)'s master branch.  Please clone [master](https://github.com/micropython/micropython) branch and build._
-* For the latest support features information of Renesas RA port, please refer to the docs/renesas-ra documents in the master branch.
+* The latest features information of Renesas RA port is described in docs/renesas-ra documents in the master branch.
 
 ## Outline
 * MicroPython runs on Renesas RA Family microcontroller boards.
@@ -12,6 +12,11 @@
 * You can control the peripherals of RA Family and connected sensors by Python Programing Language.
 
 ## Contents
+* For the latest feature information of Renesas RA port, please refer to the tentatively created docs/renesas-ra [html](html/index.html) documents.
+
+## v1.14 based information
+The following is the information based on pyboard module feature of v1.14.  Note that this is previous information.
+
 * [[How to use MicroPython for RA MCU]]
   * What to prepare
   * How to program firmware on a target board
