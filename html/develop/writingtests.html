@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+    <title>Writing tests &#8212; MicroPython 1.18 documentation</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/classic.css" />
+    <link rel="stylesheet" href="../_static/customstyle.css" type="text/css" />
+    
+    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+    <script src="../_static/jquery.js"></script>
+    <script src="../_static/underscore.js"></script>
+    <script src="../_static/doctools.js"></script>
+    
+    <link rel="shortcut icon" href="../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="The Compiler" href="compiler.html" />
+    <link rel="prev" title="Getting Started" href="gettingstarted.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="../py-modindex.html" title="Python Module Index"
+             >modules</a> |</li>
+        <li class="right" >
+          <a href="compiler.html" title="The Compiler"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="gettingstarted.html" title="Getting Started"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">MicroPython 1.18 documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">MicroPython Internals</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Writing tests</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="writing-tests">
+<span id="writingtests"></span><h1>Writing tests<a class="headerlink" href="#writing-tests" title="Permalink to this headline">¶</a></h1>
+<p>Tests in MicroPython are located at the path <code class="docutils literal notranslate"><span class="pre">tests/</span></code>. The following is a listing of
+key directories and the run-tests.py runner script:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>.
+ ├── basics
+ ├── extmod
+ ├── float
+ ├── micropython
+ ├── run-tests.py
+ ...
+</pre></div>
+</div>
+<p>There are subfolders maintained to categorize the tests. Add a test by creating a new file in one of the
+existing folders or in a new folder. It’s also possible to make custom tests outside this tests folder,
+which would be recommended for a custom port.</p>
+<p>For example, add the following code in a file <code class="docutils literal notranslate"><span class="pre">print.py</span></code> in the <code class="docutils literal notranslate"><span class="pre">tests/unix/</span></code> subdirectory:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">print_one</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+
+<span class="n">print_one</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>If you run your tests, this test should appear in the test output:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ <span class="nb">cd</span> ports/unix
+$ make tests
+skip  unix/extra_coverage.py
+pass  unix/ffi_callback.py
+pass  unix/ffi_float.py
+pass  unix/ffi_float2.py
+pass  unix/print.py
+pass  unix/time.py
+pass  unix/time2.py
+</pre></div>
+</div>
+<p>Tests are run by comparing the output from the test target against the output from CPython.
+So any test should use print statements to indicate test results.</p>
+<p>For tests that can’t be compared to CPython (i.e. micropython-specific functionality),
+you can provide a <code class="docutils literal notranslate"><span class="pre">.py.exp</span></code> file which will be used as the truth for comparison.</p>
+<p>The other way to run tests, which is useful when running on targets other than the Unix port, is:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ <span class="nb">cd</span> tests
+$ ./run-tests.py
+</pre></div>
+</div>
+<p>Then to run on a board:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ ./run-tests.py --target minimal --device /dev/ttyACM0
+</pre></div>
+</div>
+<p>And to run only a certain set of tests (eg a directory):</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ ./run-tests.py -d basics
+$ ./run-tests.py float/builtin*.py
+</pre></div>
+</div>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="gettingstarted.html"
+                          title="previous chapter">Getting Started</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="compiler.html"
+                          title="next chapter">The Compiler</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="../_sources/develop/writingtests.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<div id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</div>
+<script>$('#searchbox').show(0);</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="../py-modindex.html" title="Python Module Index"
+             >modules</a> |</li>
+        <li class="right" >
+          <a href="compiler.html" title="The Compiler"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="gettingstarted.html" title="Getting Started"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">MicroPython 1.18 documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="index.html" >MicroPython Internals</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Writing tests</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+        &#169; Copyright - The MicroPython Documentation is Copyright © 2014-2022, Damien P. George, Paul Sokolovsky, and contributors.
+      Last updated on 29 Apr 2022.
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.4.0.
+    </div>
+  </body>
+</html>
