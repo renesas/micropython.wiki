@@ -1,5 +1,6 @@
-# Home
+ Home
 * [[Home]]
+<!--
 * [[How to use MicroPython for RA MCU]]
   * What to prepare
   * How to program firmware on a target board
@@ -22,9 +23,11 @@
 * [[Limitations]]
 * [[How to build]]
 * [[How to debug]]
+-->
 
 # ホーム
 * [[ホーム]]
+<!--
 * [[RA MCU向けMicroPythonの使い方]]
   * 用意するもの
   * ファームウェアの書き込み方法
@@ -47,3 +50,4 @@
 * [[制限事項など]]
 * [[ビルド方法]]
 * [[デバッグ方法]]
+-->
