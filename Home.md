@@ -2,19 +2,19 @@
 ( [English](https://github.com/renesas/micropython/wiki) )
 ( [日本語](https://github.com/renesas/micropython/wiki/%E3%83%9B%E3%83%BC%E3%83%A0) )
 
-# Announcement (Update 2 May 2022)
-* _The Renesas RA port has been merged into [MicroPython](https://github.com/micropython/micropython)'s master branch on 29 April, 2022.  Please clone [master](https://github.com/micropython/micropython) branch and build._
+# Announcement
+* _The latest code of Renesas RA port has been merged into [MicroPython](https://github.com/micropython/micropython) master branch and maintained since 29 April, 2022._
 
 # Outline
 * MicroPython runs on Renesas RA Family microcontroller boards.
 * MicroPython supports Python Programming Language and MicroPython library which is a small subset of the Python standard library.
 * You can control the peripherals of RA Family and connected sensors by Python Programing Language.
 
-# Contents
-## v1.18 based information (latest)
-* For the latest feature information of Renesas RA port, please refer to the [Quick reference for the Renesas RA](https://docs.micropython.org/en/latest/renesas-ra/quickref.html) in [MicroPython documentation](https://docs.micropython.org/en/latest).
+# Latest version information
+* The latest information about Renesas RA port is available on [micropython.org](https://micropython.org).<BR>
+For the latest feature information of Renesas RA port, please refer to the [Quick reference for the Renesas RA](https://docs.micropython.org/en/latest/renesas-ra/quickref.html) in [MicroPython documentation](https://docs.micropython.org/en/latest).
 * For supported boards information, please refer to [Renesas RA port](https://docs.micropython.org/en/latest/renesas-ra/general.html).
-* The pre-built firmware image will be available shortly on each board page of [DOWNLOAD](https://micropython.org/download/?port=renesas-ra).
+* The pre-built firmware image is available on each board page of [DOWNLOAD](https://micropython.org/download/?port=renesas-ra).
 
 # Previous version information
 ## v1.14 based information
