@@ -16,7 +16,13 @@ For the latest feature information of Renesas RA port, please refer to the [Quic
 * For supported boards information, please refer to [Renesas RA port](https://docs.micropython.org/en/latest/renesas-ra/general.html).
 * The pre-built firmware image is available on each board page of [DOWNLOAD](https://micropython.org/download/?port=renesas-ra).
 
-# Previous version information
+# How to build
+* [[How to build]]
+
+# How to debug
+* [[How to debug]]
+
+# Legacy version
 ## v1.14 based information
 * Below is the information based on `pyb` module of v1.14.
 
@@ -40,6 +46,3 @@ For the latest feature information of Renesas RA port, please refer to the [Quic
   * [[Sample Asyncio]]
   * [[Sample – REPL Prompt]]
 * [[Limitations]]
-* [[How to build]]
-* [[How to debug]]
-
