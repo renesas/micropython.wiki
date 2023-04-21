@@ -29,45 +29,43 @@
         PATH="/c/Users/xxxxx/AppData/Local/Programs/Python/Python310/Scripts":"${PATH}"
         ```
     * Close "MSYS2 MinGW 64 bit" and run again.
-    * Make a clone of ra-development-v1.18 branch in local PC.
+    * Make a clone of micropython.git in local PC.
         ```
-        $ git clone https://github.com/renesas/micropython.git -b ra-development-v1.18
+        $ git clone https://github.com/micropython/micropython.git
         ```
-    * Update submodules:
-        ```
-        $ cd micropython
-        $ git submodule update --init
-        ```
-    <!--- In case of v1.18
-    * Change PROG definition in mpy-cross/Makefile:
-        from
-        ```
-        PROG = mpy-cross
-        ```
-        to
-        ```
-        PROG = mpy-cross.exe
-        ```
-    --->
-    * Build mpy-cross.exe:
+    * Build mpy-cross:
         ```
         $ make -C mpy-cross
         ```
-    * Build MicroPython for RA:
+    * Update submodules:
         ```
-        $ cd ports/ra
+        $ cd ports/renesas-ra
+        $ make submodules
+        ```
+    * Build MicroPython for RENESAS-RA:
+        ```
+        $ cd ports/renesas-ra
         $ ./build_all_boards.sh
         ```
         or
         ```
-        $ cd ports/ra
-        $ ./build_ra4m1_clicker.sh
-        $ ./build_ra4m1_ek.sh
-        $ ./build_ra4w1_ek.sh
-        $ ./build_ra6m1_ek.sh
-        $ ./build_ra6m2_ek.sh
+        $ cd ports/renesas-ra
+        $ make BOARD=RA6M2_EK clean
+        $ make BOARD=RA6M2_EK
+        $ make BOARD=RA6M1_EK clean
+        $ make BOARD=RA6M1_EK
+        $ make BOARD=RA4W1_EK clean
+        $ make BOARD=RA4W1_EK
+        $ make BOARD=RA4M1_EK clean
+        $ make BOARD=RA4M1_EK
+        $ make BOARD=RA4M1_CLICKER clean
+        $ make BOARD=RA4M1_CLICKER
         ```
-    * Hex files of MicroPython for RA are generated in the following fodler in ports/ra.  You can program this firmware.hex to the target board.
+        If you want to debug the program, please add `DEBUG=1`. For example in case of RA6M2_EK board as below.
+        ```
+        $ make DEBUG=1 BOARD=RA6M2_EK
+        ```
+    * Hex files of MicroPython for RA are generated in the following folder in ports/renesas-ra.  You can program this firmware.hex to the target board.
         ```
         build-RA4M1_CLICKER/firmware.hex
         build-RA4M1_EK/firmware.hex
