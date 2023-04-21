@@ -14,7 +14,7 @@
 * The latest information about Renesas RA port is available on [micropython.org](https://micropython.org).<BR>
 For the latest feature information of Renesas RA port, please refer to the [Quick reference for the Renesas RA](https://docs.micropython.org/en/latest/renesas-ra/quickref.html) in [MicroPython documentation](https://docs.micropython.org/en/latest).
 * For supported boards information, please refer to [Renesas RA port](https://docs.micropython.org/en/latest/renesas-ra/general.html).
-* The pre-built firmware image is available on each board page of [DOWNLOAD](https://micropython.org/download/?port=renesas-ra).
+* The pre-built firmware image is available on each board page of [DOWNLOAD](https://micropython.org/download/?port=renesas-ra).  The page also includes intallation instructions.
 
 # How to build
 * [[How to build]]
